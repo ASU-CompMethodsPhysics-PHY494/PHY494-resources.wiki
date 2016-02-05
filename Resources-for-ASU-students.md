@@ -34,8 +34,8 @@ Every time you use one of the machines, you need to install the python software 
 
 Follow the instructions on [installing Python with Anaconda](http://asu-compmethodsphysics-phy494.github.io/ASU-PHY494/2016/01/12/00_Setting_up_the_environment/#python). In short, [download the Mac OS X installer for Python 3.5, 64 bit](https://www.continuum.io/downloads#_macosx) and run it. The following might "just work"; if not, you need to get the links from the [Anaconda installer webpage](https://www.continuum.io/downloads#_macosx):
 ```
-curl https://3230d63b5fc54e62148e-c95ac804525aac4b6dba79b00b39d1d3.ssl.cf1.rackcdn.com/Anaconda2-2.5.0-MacOSX-x86_64.sh -O
-bash Anaconda2-2.5.0-MacOSX-x86_64.sh
+curl https://3230d63b5fc54e62148e-c95ac804525aac4b6dba79b00b39d1d3.ssl.cf1.rackcdn.com/Anaconda3-2.5.0-MacOSX-x86_64.sh -O
+bash Anaconda3-2.5.0-MacOSX-x86_64.sh
 ```
 and answer all questions with *yes*.
 
