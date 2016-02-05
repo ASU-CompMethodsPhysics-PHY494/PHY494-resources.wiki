@@ -10,6 +10,7 @@ Note that when you log out, your work will be gone so you **must commit any chan
 The iMacs have
 * `bash`
 * `git`
+* editors (`nano`, `vim`, `emacs`, *TextWrangler*)
 
 #### bash
 Open `Terminal.app` in `/Applications/Utilities`: The easiest way to do this is
