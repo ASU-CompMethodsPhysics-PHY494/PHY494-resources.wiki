@@ -13,6 +13,7 @@ The iMacs have
 
 #### bash
 Open `Terminal.app` in `/Applications/Utilities`: The easiest way to do this is
+
 1. Select Finder icon from the menu bar at the bottom or click on the background (status bar should display *Finder*).
 2. Choose Menu *Go* -> *Utilities* (or just hit `shift + command + U` (all at the same time)). The *Utilities* folder should open.
 3. Find *Terminal* and double click. (You can drag it to your menu bar for easier access.)
