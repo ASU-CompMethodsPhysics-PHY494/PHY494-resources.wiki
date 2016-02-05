@@ -1,10 +1,10 @@
-Resources and notes for the [ASU PHY 494 Computational Methods in Physics](http://asu-compmethodsphysics-phy494.github.io/ASU-PHY494/) class, specific for ASU students.
+Resources and notes for the [ASU PHY 494 Computational Methods in Physics](http://asu-compmethodsphysics-phy494.github.io/ASU-PHY494/) class, **specific for ASU students.**
 
-## Using ASU Computing Commons 102 (CPCOM 102)
+To work on problems outside class hours, got to the ASU Tempe campus [Computing Commons 102](https://ucc.asu.edu/sites/hours-and-locations/tempe-locations/cpcom-102/) (**CPCOM 102**) on Palm Walk between the ASU Bookstore and Physical Education Building West. 
 
-Use the iMacs. Boot the *Mac OS X* environment (use your ASURITE username and password).
+Use the **iMacs** near the back of the room. Boot the *Mac OS X* environment (use your ASURITE username and password). (The on-switch is at the back on the left hand side, just in case.)
 
-Note that when you log out, your work will be gone so you **must commit any changes to your repository** or save to a flash drive or cloud storage.
+**Note that when you log out, your work will be gone** so you **must commit any changes to your repository** or save to a flash drive or cloud storage.
 
 ### Available software
 The iMacs have
