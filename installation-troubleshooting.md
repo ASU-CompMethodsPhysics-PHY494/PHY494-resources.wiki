@@ -47,7 +47,7 @@ This solution assumes that **you installed Anaconda3 in the [default location](h
    ```bash
    which conda
    ```
-   Should print something like `/c/Users/YOUR-USERNAME/Anaconda3/conda`.
+   Should print something like `/c/Users/YOUR-USERNAME/Anaconda3/Scripts/conda`.
 
 Then try out again to run `pip` or `python`.
 
