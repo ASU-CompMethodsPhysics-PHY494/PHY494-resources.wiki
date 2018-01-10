@@ -7,6 +7,7 @@ For the best experience use Linux or Mac OS X but Windows also works.
 
 If you have **problems with the installation**, consult
 * [[installation troubleshooting]]
+* ask an instructor for help
 
 # Using ASU machines
 * During the class you will have a functioning laptop that we install.
