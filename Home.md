@@ -1,9 +1,13 @@
 Resources and notes for the [ASU PHY 494 Computational Methods in Physics](http://asu-compmethodsphysics-phy494.github.io/ASU-PHY494/) class.
 
 # Using your own laptop
-Follow the set-up instructions in [00 Setting up the environment](http://asu-compmethodsphysics-phy494.github.io/ASU-PHY494/2016/01/12/00_Setting_up_the_environment/).
+Follow the set-up instructions in [00 Setting up the environment](http://asu-compmethodsphysics-phy494.github.io/ASU-PHY494/2018/01/09/00_Setting_up_the_environment/).
 
 For the best experience use Linux or Mac OS X but Windows also works.
+
+If you have **problems with the installation**, consult
+* [[installation troubleshooting]]
+* SoftwareCarpentry's [Configuration Problems and Solutions](https://github.com/swcarpentry/workshop-template/wiki/Configuration-Problems-and-Solutions)
 
 # Using ASU machines
 * During the class you will have a functioning laptop that we install.
