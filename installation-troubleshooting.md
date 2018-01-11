@@ -55,6 +55,35 @@ Then try out again to run `pip` or `python`.
 Newer versions of [Anaconda do not add themselves to the Windows PATH](https://docs.anaconda.com/anaconda/faq#should-i-add-anaconda-to-the-windows-path) anymore. The installer for Anaconda3 now recommends users by default to NOT add anaconda path to Windows PATH environment variable and thus our installation instructions for windows lead to an installation with Anaconda3 not immediately accessible from the command line.
 
 
+## VPython: notebook stays blank, no box shown
+
+The box in VPython is not visible, only a blank square. (Note: initially you look at the box side on so it looks like a gray square on black background.) 
+
+Try  opening the notebook in the Chrome web browser instead of Explorer/Edge: Just type `http://localhost:8888` in Chrome's URL bar.
+
 # macOS
 
+## Error 49 when running jupyter notebook
+On macOS, if you get the error *OSError: [Errno 49] Can't assign requested address* you might need to use 
+```bash
+jupyter notebook --ip=127.0.0.1
+```
+
 # Linux
+
+# General
+The following problems can occur independent of the operating system
+
+## Wrong conda is used
+
+Wrong `conda` is used. Check 
+```bash
+which conda
+``` 
+in the terminal: it  should show a path in your home directory. E.g., for user "physics": 
+- Windows: `/c/Users/Physics/Anaconda3/conda`
+- macOS: `/Users/physics/Anaconda3/conda`
+- Linux: `/home/physics/Anaconda3/conda`
+
+Try exiting the terminal and open  a new terminal (or git bash) and try again. Changes to PATH only take effect when a new shell is opened.
+
