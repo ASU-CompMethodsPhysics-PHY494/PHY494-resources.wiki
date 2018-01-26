@@ -9,6 +9,8 @@ If you have **problems with the installation**, consult
 * [[installation troubleshooting]]
 * ask an instructor for help
 
+# More Python resources
+
 If you want more **Python exercises**
 * [[Python tutorials]]
 
