@@ -2,8 +2,8 @@ If you want to do more Python exercises then you will find that the internet is 
 
 However, the following seem to be useful resources --- having them listed here is not a endorsement or guarantee of any kind. Have a look and decide for yourself (feeback is welcome!):
 
-1. The official [Python Beginner's Guide](https://www.python.org/about/gettingstarted/)
-2. The official [Python Tutorial](https://docs.python.org/3/tutorial/index.html)
+1. The official [Python Beginner's Guide](https://www.python.org/about/gettingstarted/) gives various links, but no exercises.
+2. The official [Python Tutorial](https://docs.python.org/3/tutorial/index.html) is well worth working through, but if you feel that it already presupposes to much programming then start looking at the following resources, too.
 3. Software Carpentry's [Programming with Python](http://swcarpentry.github.io/p4thon-novice-inflammation/) (a tutorial that is normally instructor-guided but can be easily done in self-study)
 4. Swaroop CH's [A Byte of Python](https://python.swaroopch.com/) (free online book)
 5. Code Academy's [Learn Python](https://www.codecademy.com/learn/learn-python) (a professional step-by-step tutorial with a substantial amount of free content but some parts of the tutorial require payment; however, the free parts are definitely worth checking out, especially if you like small steps and instant checks if you did it correctly)
