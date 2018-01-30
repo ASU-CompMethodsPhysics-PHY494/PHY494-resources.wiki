@@ -7,5 +7,6 @@ However, the following seem to be useful resources --- having them listed here i
 3. Software Carpentry's [Programming with Python](http://swcarpentry.github.io/p4thon-novice-inflammation/) (a tutorial that is normally instructor-guided but can be easily done in self-study)
 4. Swaroop CH's [A Byte of Python](https://python.swaroopch.com/) (free online book)
 5. Code Academy's [Learn Python](https://www.codecademy.com/learn/learn-python) (a professional step-by-step tutorial with a substantial amount of free content but some parts of the tutorial require payment; however, the free parts are definitely worth checking out, especially if you like small steps and instant checks that tell you if you did it correctly)
-6. [Exercism: Python](http://exercism.io/languages/python/about) is quite good, but more suited for intermediate levels. But check it out, it's quite innovative (and free).
+6. [Codefights](https://codefights.com/) has a lot of exercises (in Python and many other languages) and "gamifies" them; it also provides challenges and interview questions. (You can sign up with your GitHub account.)
+7. [Exercism: Python](http://exercism.io/languages/python/about) is quite good, but more suited for intermediate levels. But check it out, it's quite innovative (and free).
 
