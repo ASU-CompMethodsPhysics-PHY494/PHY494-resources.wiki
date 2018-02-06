@@ -61,6 +61,17 @@ The box in VPython is not visible, only a blank square. (Note: initially you loo
 
 Try  opening the notebook in the Chrome web browser instead of Explorer/Edge: Just type `http://localhost:8888` in Chrome's URL bar.
 
+## git-bash hangs on start-up
+It is possible that the startup files for the bash shell got corrupted. Try finding any of the following files in your home directory (typically `C:\Users\USERNAME`) and rename them (which inactivates them). Not all files might be present:
+
+* .bashrc --> X.bashrc
+* .bash_profile --> X.bash_profile
+* .profile --> X.profile
+
+Then try re-opening git-bash.
+
+If it works you can then look at your X.<something> files to see if there was anything in there that might have been responsible for the problems or show them to your instructor.
+
 # macOS
 
 ## Error 49 when running jupyter notebook
