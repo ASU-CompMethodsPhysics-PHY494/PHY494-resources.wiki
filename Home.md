@@ -9,6 +9,10 @@ If you have **problems with the installation**, consult
 * [[installation troubleshooting]]
 * ask an instructor for help
 
+# Issues with obtaining and submitting homework
+
+* [[update.sh script disappeared]]
+
 # More Python resources
 
 If you want more **Python exercises**
