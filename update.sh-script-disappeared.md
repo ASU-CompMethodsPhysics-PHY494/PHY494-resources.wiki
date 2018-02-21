@@ -6,6 +6,7 @@ bash ./scripts/update.sh
 Some of you (on **Windows**) reported that this does not work
 - You get an error similar to **Cannot update scripts/update.sh. Permission denied.** 
 - And then `scripts/update.sh` has **disappeared**!
+(see issue [#4](https://github.com/ASU-CompMethodsPhysics-PHY494/PHY494-resources/issues/4))
 
 The following should be a work-around the problem. Please try it out **or ask for help**.
 
