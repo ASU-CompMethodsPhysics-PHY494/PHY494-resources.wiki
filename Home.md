@@ -13,8 +13,9 @@ If you have **problems with the installation**, consult
 
 * [[update.sh script disappeared]]
 
-# More Python resources
-
+# More Learning Resources
+## Shell
+## Python
 If you want more **Python exercises**
 * [[Python tutorials]]
 
