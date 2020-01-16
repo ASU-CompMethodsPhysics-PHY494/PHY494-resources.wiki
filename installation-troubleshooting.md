@@ -54,6 +54,66 @@ Then try out again to run `pip` or `python`.
 ### explanation
 Newer versions of [Anaconda do not add themselves to the Windows PATH](https://docs.anaconda.com/anaconda/faq#should-i-add-anaconda-to-the-windows-path) anymore. The installer for Anaconda3 now recommends users by default to NOT add anaconda path to Windows PATH environment variable and thus our installation instructions for windows lead to an installation with Anaconda3 not immediately accessible from the command line.
 
+## start `atom` from the git-bash commandline
+### Description
+It should be possible to launch the `atom` editor from bash in git-bash like
+```
+atom new.py
+```
+Instead it gives an error that `atom` cannot be found.
+
+### solution
+You need to add the directory where the `atom.exe` executable resides to your `PATH` environment variable.
+
+First you need to find the location:
+1. Right click on Your atom icon where you usually open atom editor and click Properties
+2. Copy *Start in directory*; it looks like this
+
+   ```
+   start in:  C:\Users\YOURNAME\AppData\Local\atom\app-X.Y.Z
+   ```
+    where YOURNAME is your username and X.Y.Z is the installed version.
+3. Transform into a UNIX path:
+   * backslashes to forward slashes: `\` to `/`
+   * `C:` becomes `/c`
+
+   It should look similar to
+
+   ```
+   /c/Users/YOURNAME/AppData/Local/atom/app-X.Y.Z
+   ```
+   (still using YOUR file path!)
+
+Then add it to your bash start up file:
+
+1. open git-bash
+1. Execute the command below but make sure that the line starting with `MYATOMDIR` contains your transformed path!
+
+   ```bash
+   cat >> $HOME/.bash_profile << 'EOF'
+   # PHY494 add atom to PATH for git-bash
+   # see https://github.com/ASU-CompMethodsPhysics-PHY494/PHY494-resources/wiki/installation-troubleshooting
+   MYATOMDIR="/c/Users/YOURNAME/AppData/Local/atom/app-X.Y.Z"
+   export PATH="$PATH:$MYATOMDIR"
+   unset MYATOMDIR
+   EOF
+   ```
+2. close your git-bash terminal
+3. open a new git-bash terminal
+4. try to run
+
+   ```bash
+   atom new.py
+   ```
+
+   It should open an empty file in `atom`.
+
+#### Sources
+* [How to Open Atom in Git Bash (Windows 10)](https://cmiaral.com/how-to-open-atom-in-git-bash-windows-10/)
+* StackOverflow: [Open Atom editor from git shell](https://stackoverflow.com/a/37291770/)
+
+### other workarounds
+* Inside `atom`, navigate to the directory and then [Open Terminal Here](https://atom.io/packages/open-bash-git) (Open the Terminal (Mac OS X, Linux) or Git-Bash terminal (Windows) in the given directory via context menu or keyboard shortcut.)
 
 ## VPython: notebook stays blank, no box shown
 
