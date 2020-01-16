@@ -1,4 +1,4 @@
-Installing a complex scientific computing environment or a diverse set of laptops is very challenging. Even though [our instructions](http://asu-compmethodsphysics-phy494.github.io/ASU-PHY494/2018/01/09/00_Setting_up_the_environment/) work for most students, there are many ways in which something can not quite work the way as expected.
+Installing a complex scientific computing environment or a diverse set of laptops is very challenging. Even though [our instructions](https://asu-compmethodsphysics-phy494.github.io/ASU-PHY494/2020/01/13/00_Setting_up_the_environment/) work for most students, there are many ways in which something can not quite work the way as expected.
 
 This page collects notes and recipes on **trouble shooting** (or "debugging" as we say) the installation process. 
 
