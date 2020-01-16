@@ -62,7 +62,15 @@ atom new.py
 ```
 Instead it gives an error that `atom` cannot be found.
 
-### solution
+First try solution 1, then solution 2.
+
+### solution 1
+
+The Atom menu bar has a command named *"Install Shell Commands"* which installs the `atom` and `apm` commands, as described
+under [Opening a File](https://flight-manual.atom.io/getting-started/sections/atom-basics/#opening-a-file)
+Run the command and provide your system administrator password if requested.
+
+### solution 2
 You need to add the directory where the `atom.exe` executable resides to your `PATH` environment variable.
 
 First you need to find the location:
